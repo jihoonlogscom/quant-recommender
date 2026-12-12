@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-12",
   "ruleset": "balanced_v3",
   "market_regime": {
     "kr": {
@@ -14,32 +14,32 @@
     }
   },
   "universe_size": {
-    "kr": 3,
+    "kr": 232,
     "us": 239
   },
   "backtest": {
     "hit_d5": 0.514,
-    "hit_d20": 0.528,
-    "hit_d60": 0.542,
-    "deflated_sharpe": 0.983,
-    "pbo": 0.157
+    "hit_d20": 0.526,
+    "hit_d60": 0.537,
+    "deflated_sharpe": 0.961,
+    "pbo": 0.057
   },
   "backtest_by_market": {
     "KR": {
-      "hit_d5": 0.49,
-      "hit_d20": 0.521,
-      "hit_d60": 0.548,
-      "deflated_sharpe": 0.991,
-      "pbo": 0.214,
+      "hit_d5": 0.502,
+      "hit_d20": 0.519,
+      "hit_d60": 0.542,
+      "deflated_sharpe": 0.986,
+      "pbo": 0.071,
       "ruleset_ok": true,
       "verified": 0
     },
     "US": {
-      "hit_d5": 0.537,
-      "hit_d20": 0.536,
-      "hit_d60": 0.535,
-      "deflated_sharpe": 0.975,
-      "pbo": 0.1,
+      "hit_d5": 0.526,
+      "hit_d20": 0.534,
+      "hit_d60": 0.532,
+      "deflated_sharpe": 0.935,
+      "pbo": 0.043,
       "ruleset_ok": true,
       "verified": 0
     }
@@ -47,8 +47,8 @@
   "factor_ic": {
     "KR": {
       "momentum": {
-        "ic": 0.0067,
-        "t": 0.41,
+        "ic": 0.0081,
+        "t": 0.49,
         "n": 101
       },
       "value": {
@@ -57,8 +57,8 @@
         "n": 0
       },
       "quality": {
-        "ic": -0.0096,
-        "t": -1.22,
+        "ic": -0.0079,
+        "t": -0.96,
         "n": 101
       },
       "supply": {
@@ -67,15 +67,15 @@
         "n": 0
       },
       "tech": {
-        "ic": -0.0026,
-        "t": -0.19,
+        "ic": -0.0043,
+        "t": -0.32,
         "n": 101
       }
     },
     "US": {
       "momentum": {
-        "ic": 0.0104,
-        "t": 0.52,
+        "ic": 0.013,
+        "t": 0.62,
         "n": 101
       },
       "value": {
@@ -94,8 +94,8 @@
         "n": 0
       },
       "tech": {
-        "ic": 0.0133,
-        "t": 0.8,
+        "ic": 0.0158,
+        "t": 0.92,
         "n": 101
       }
     }
@@ -109,8 +109,8 @@
       "supply": 0.0
     },
     "US": {
-      "momentum": 0.4388,
-      "tech": 0.5612,
+      "momentum": 0.4514,
+      "tech": 0.5486,
       "value": 0.0,
       "quality": 0.0,
       "supply": 0.0
@@ -118,100 +118,1284 @@
   },
   "recommendations": [
     {
-      "ticker": "042000",
-      "name": "카페24",
+      "ticker": "263860",
+      "name": "지니언스",
       "market": "KR",
       "sector": "",
       "score": 100,
       "factors": {
         "momentum": 1.0,
         "value": 0.5,
-        "quality": 0.8,
+        "quality": 0.889,
         "supply": 0.5,
-        "tech": 0.5
+        "tech": 0.96
       },
       "prob_up": {
-        "d5": 0.49,
-        "d20": 0.521,
-        "d60": 0.548
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
       },
       "signal": "watch",
       "entry": {
-        "low": 21490,
-        "high": 23026
+        "low": 63895,
+        "high": 70623
       },
       "targets": {
-        "bear": 20530,
-        "base": 27250,
-        "bull": 32050
+        "bear": 59689,
+        "base": 89127,
+        "bull": 110154
       },
-      "stop": 18610,
+      "stop": 51279,
       "verified": false,
       "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
     },
     {
-      "ticker": "124500",
-      "name": "아이티센글로벌",
+      "ticker": "053800",
+      "name": "안랩",
       "market": "KR",
       "sector": "",
-      "score": 40,
+      "score": 100,
       "factors": {
-        "momentum": 0.4,
+        "momentum": 0.997,
         "value": 0.5,
-        "quality": 0.4,
+        "quality": 0.902,
         "supply": 0.5,
-        "tech": 0.5
+        "tech": 0.96
       },
       "prob_up": {
-        "d5": 0.487,
-        "d20": 0.509,
-        "d60": 0.524
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
       },
-      "signal": "sell",
+      "signal": "watch",
       "entry": {
-        "low": 0,
-        "high": 0
+        "low": 202332,
+        "high": 222601
       },
       "targets": {
-        "bear": 0,
-        "base": 0,
-        "bull": 0
+        "bear": 189664,
+        "base": 278339,
+        "bull": 341679
       },
-      "stop": 0,
+      "stop": 164329,
       "verified": false,
-      "note": "모멘텀·추세 약화 · 20일 상승확률 51% — 약세, 신규매수 회피"
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
     },
     {
-      "ticker": "005690",
-      "name": "파미셀",
+      "ticker": "000500",
+      "name": "가온전선",
       "market": "KR",
       "sector": "",
-      "score": 20,
+      "score": 99,
       "factors": {
-        "momentum": 0.2,
+        "momentum": 0.987,
         "value": 0.5,
-        "quality": 1.0,
+        "quality": 0.413,
         "supply": 0.5,
-        "tech": 0.5
+        "tech": 0.798
       },
       "prob_up": {
-        "d5": 0.518,
-        "d20": 0.541,
-        "d60": 0.554
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
       },
-      "signal": "sell",
+      "signal": "watch",
       "entry": {
-        "low": 0,
-        "high": 0
+        "low": 237739,
+        "high": 254956
       },
       "targets": {
-        "bear": 0,
-        "base": 0,
-        "bull": 0
+        "bear": 226979,
+        "base": 302304,
+        "bull": 356107
       },
-      "stop": 0,
+      "stop": 205457,
       "verified": false,
-      "note": "모멘텀 약화 · 20일 상승확률 54% — 약세, 신규매수 회피"
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "043260",
+      "name": "성호전자",
+      "market": "KR",
+      "sector": "",
+      "score": 99,
+      "factors": {
+        "momentum": 0.995,
+        "value": 0.5,
+        "quality": 0.943,
+        "supply": 0.5,
+        "tech": 0.088
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 17985,
+        "high": 19993
+      },
+      "targets": {
+        "bear": 16731,
+        "base": 25513,
+        "bull": 31786
+      },
+      "stop": 14221,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "092870",
+      "name": "엑시콘",
+      "market": "KR",
+      "sector": "",
+      "score": 99,
+      "factors": {
+        "momentum": 0.99,
+        "value": 0.5,
+        "quality": 0.687,
+        "supply": 0.5,
+        "tech": 0.798
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 51105,
+        "high": 56857
+      },
+      "targets": {
+        "bear": 47511,
+        "base": 72673,
+        "bull": 90646
+      },
+      "stop": 40321,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "290550",
+      "name": "디케이티",
+      "market": "KR",
+      "sector": "",
+      "score": 99,
+      "factors": {
+        "momentum": 0.992,
+        "value": 0.5,
+        "quality": 0.765,
+        "supply": 0.5,
+        "tech": 0.798
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 29325,
+        "high": 32005
+      },
+      "targets": {
+        "bear": 27650,
+        "base": 39375,
+        "bull": 47750
+      },
+      "stop": 24300,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "437730",
+      "name": "삼현",
+      "market": "KR",
+      "sector": "",
+      "score": 98,
+      "factors": {
+        "momentum": 0.984,
+        "value": 0.5,
+        "quality": 0.651,
+        "supply": 0.5,
+        "tech": 0.96
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 79236,
+        "high": 85259
+      },
+      "targets": {
+        "bear": 75471,
+        "base": 101821,
+        "bull": 120643
+      },
+      "stop": 67943,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "010170",
+      "name": "대한광통신",
+      "market": "KR",
+      "sector": "",
+      "score": 98,
+      "factors": {
+        "momentum": 0.982,
+        "value": 0.5,
+        "quality": 0.114,
+        "supply": 0.5,
+        "tech": 0.96
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 14934,
+        "high": 15840
+      },
+      "targets": {
+        "bear": 14367,
+        "base": 18332,
+        "bull": 21164
+      },
+      "stop": 13234,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "356680",
+      "name": "엑스게이트",
+      "market": "KR",
+      "sector": "",
+      "score": 98,
+      "factors": {
+        "momentum": 0.979,
+        "value": 0.5,
+        "quality": 0.736,
+        "supply": 0.5,
+        "tech": 0.96
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 27140,
+        "high": 29956
+      },
+      "targets": {
+        "bear": 25381,
+        "base": 37698,
+        "bull": 46496
+      },
+      "stop": 21861,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "089590",
+      "name": "제주항공",
+      "market": "KR",
+      "sector": "",
+      "score": 98,
+      "factors": {
+        "momentum": 0.977,
+        "value": 0.5,
+        "quality": 0.041,
+        "supply": 0.5,
+        "tech": 0.96
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 9365,
+        "high": 9917
+      },
+      "targets": {
+        "bear": 9020,
+        "base": 11435,
+        "bull": 13160
+      },
+      "stop": 8330,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "192820",
+      "name": "코스맥스",
+      "market": "KR",
+      "sector": "",
+      "score": 97,
+      "factors": {
+        "momentum": 0.972,
+        "value": 0.5,
+        "quality": 0.517,
+        "supply": 0.5,
+        "tech": 0.96
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 332893,
+        "high": 350664
+      },
+      "targets": {
+        "bear": 321786,
+        "base": 399536,
+        "bull": 455071
+      },
+      "stop": 299571,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "028050",
+      "name": "삼성E&A",
+      "market": "KR",
+      "sector": "",
+      "score": 97,
+      "factors": {
+        "momentum": 0.974,
+        "value": 0.5,
+        "quality": 0.661,
+        "supply": 0.5,
+        "tech": 0.96
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 63961,
+        "high": 66584
+      },
+      "targets": {
+        "bear": 62321,
+        "base": 73796,
+        "bull": 81993
+      },
+      "stop": 59043,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "089860",
+      "name": "롯데렌탈",
+      "market": "KR",
+      "sector": "",
+      "score": 97,
+      "factors": {
+        "momentum": 0.966,
+        "value": 0.5,
+        "quality": 0.191,
+        "supply": 0.5,
+        "tech": 0.798
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 58086,
+        "high": 58429
+      },
+      "targets": {
+        "bear": 57871,
+        "base": 59371,
+        "bull": 60443
+      },
+      "stop": 57443,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "468530",
+      "name": "프로티나",
+      "market": "KR",
+      "sector": "",
+      "score": 96,
+      "factors": {
+        "momentum": 0.964,
+        "value": 0.5,
+        "quality": 0.062,
+        "supply": 0.5,
+        "tech": 0.96
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 65482,
+        "high": 70951
+      },
+      "targets": {
+        "bear": 62064,
+        "base": 85989,
+        "bull": 103079
+      },
+      "stop": 55229,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "281820",
+      "name": "케이씨텍",
+      "market": "KR",
+      "sector": "",
+      "score": 96,
+      "factors": {
+        "momentum": 0.959,
+        "value": 0.5,
+        "quality": 0.886,
+        "supply": 0.5,
+        "tech": 0.798
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 92511,
+        "high": 100974
+      },
+      "targets": {
+        "bear": 87221,
+        "base": 124246,
+        "bull": 150693
+      },
+      "stop": 76643,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "328130",
+      "name": "루닛",
+      "market": "KR",
+      "sector": "",
+      "score": 95,
+      "factors": {
+        "momentum": 0.951,
+        "value": 0.5,
+        "quality": 0.111,
+        "supply": 0.5,
+        "tech": 0.96
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 16068,
+        "high": 17255
+      },
+      "targets": {
+        "bear": 15326,
+        "base": 20521,
+        "bull": 24231
+      },
+      "stop": 13841,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "012750",
+      "name": "에스원",
+      "market": "KR",
+      "sector": "",
+      "score": 95,
+      "factors": {
+        "momentum": 0.946,
+        "value": 0.5,
+        "quality": 0.793,
+        "supply": 0.5,
+        "tech": 0.798
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 101979,
+        "high": 105213
+      },
+      "targets": {
+        "bear": 99957,
+        "base": 114107,
+        "bull": 124214
+      },
+      "stop": 95914,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "007810",
+      "name": "코리아써키트",
+      "market": "KR",
+      "sector": "",
+      "score": 95,
+      "factors": {
+        "momentum": 0.948,
+        "value": 0.5,
+        "quality": 0.587,
+        "supply": 0.5,
+        "tech": 0.798
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 73862,
+        "high": 80322
+      },
+      "targets": {
+        "bear": 69825,
+        "base": 98088,
+        "bull": 118275
+      },
+      "stop": 61750,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "218410",
+      "name": "RFHIC",
+      "market": "KR",
+      "sector": "",
+      "score": 94,
+      "factors": {
+        "momentum": 0.935,
+        "value": 0.5,
+        "quality": 0.801,
+        "supply": 0.5,
+        "tech": 0.798
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 67914,
+        "high": 73331
+      },
+      "targets": {
+        "bear": 64529,
+        "base": 88229,
+        "bull": 105157
+      },
+      "stop": 57757,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "003490",
+      "name": "대한항공",
+      "market": "KR",
+      "sector": "",
+      "score": 94,
+      "factors": {
+        "momentum": 0.938,
+        "value": 0.5,
+        "quality": 0.189,
+        "supply": 0.5,
+        "tech": 0.96
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 31480,
+        "high": 32472
+      },
+      "targets": {
+        "bear": 30861,
+        "base": 35198,
+        "bull": 38296
+      },
+      "stop": 29621,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "121600",
+      "name": "나노신소재",
+      "market": "KR",
+      "sector": "",
+      "score": 94,
+      "factors": {
+        "momentum": 0.943,
+        "value": 0.5,
+        "quality": 0.439,
+        "supply": 0.5,
+        "tech": 0.96
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 69379,
+        "high": 74373
+      },
+      "targets": {
+        "bear": 66257,
+        "base": 88107,
+        "bull": 103714
+      },
+      "stop": 60014,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "131290",
+      "name": "티에스이",
+      "market": "KR",
+      "sector": "",
+      "score": 94,
+      "factors": {
+        "momentum": 0.941,
+        "value": 0.5,
+        "quality": 0.788,
+        "supply": 0.5,
+        "tech": 0.798
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 173396,
+        "high": 186362
+      },
+      "targets": {
+        "bear": 165293,
+        "base": 222018,
+        "bull": 262536
+      },
+      "stop": 149086,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "181710",
+      "name": "NHN",
+      "market": "KR",
+      "sector": "",
+      "score": 93,
+      "factors": {
+        "momentum": 0.93,
+        "value": 0.5,
+        "quality": 0.419,
+        "supply": 0.5,
+        "tech": 0.96
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 60375,
+        "high": 65055
+      },
+      "targets": {
+        "bear": 57450,
+        "base": 77925,
+        "bull": 92550
+      },
+      "stop": 51600,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "036540",
+      "name": "SFA반도체",
+      "market": "KR",
+      "sector": "",
+      "score": 93,
+      "factors": {
+        "momentum": 0.933,
+        "value": 0.5,
+        "quality": 0.457,
+        "supply": 0.5,
+        "tech": 0.426
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 8029,
+        "high": 8670
+      },
+      "targets": {
+        "bear": 7629,
+        "base": 10434,
+        "bull": 12437
+      },
+      "stop": 6827,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "180640",
+      "name": "한진칼",
+      "market": "KR",
+      "sector": "",
+      "score": 93,
+      "factors": {
+        "momentum": 0.925,
+        "value": 0.5,
+        "quality": 0.656,
+        "supply": 0.5,
+        "tech": 0.798
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 175586,
+        "high": 194489
+      },
+      "targets": {
+        "bear": 163771,
+        "base": 246471,
+        "bull": 305543
+      },
+      "stop": 140143,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "068270",
+      "name": "셀트리온",
+      "market": "KR",
+      "sector": "",
+      "score": 92,
+      "factors": {
+        "momentum": 0.92,
+        "value": 0.5,
+        "quality": 0.806,
+        "supply": 0.5,
+        "tech": 0.96
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 215018,
+        "high": 220589
+      },
+      "targets": {
+        "bear": 211536,
+        "base": 235911,
+        "bull": 253321
+      },
+      "stop": 204571,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "021240",
+      "name": "코웨이",
+      "market": "KR",
+      "sector": "",
+      "score": 91,
+      "factors": {
+        "momentum": 0.915,
+        "value": 0.5,
+        "quality": 0.85,
+        "supply": 0.5,
+        "tech": 0.798
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 105804,
+        "high": 108998
+      },
+      "targets": {
+        "bear": 103807,
+        "base": 117782,
+        "bull": 127764
+      },
+      "stop": 99814,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "011200",
+      "name": "HMM",
+      "market": "KR",
+      "sector": "",
+      "score": 91,
+      "factors": {
+        "momentum": 0.91,
+        "value": 0.5,
+        "quality": 0.773,
+        "supply": 0.5,
+        "tech": 0.96
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 23521,
+        "high": 24128
+      },
+      "targets": {
+        "bear": 23141,
+        "base": 25797,
+        "bull": 27695
+      },
+      "stop": 22382,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "295310",
+      "name": "에이치브이엠",
+      "market": "KR",
+      "sector": "",
+      "score": 90,
+      "factors": {
+        "momentum": 0.904,
+        "value": 0.5,
+        "quality": 0.752,
+        "supply": 0.5,
+        "tech": 0.426
+      },
+      "prob_up": {
+        "d5": 0.502,
+        "d20": 0.519,
+        "d60": 0.542
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 65879,
+        "high": 71033
+      },
+      "targets": {
+        "bear": 62657,
+        "base": 85207,
+        "bull": 101314
+      },
+      "stop": 56214,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 52% — 관망"
+    },
+    {
+      "ticker": "018260",
+      "name": "삼성에스디에스",
+      "market": "KR",
+      "sector": "",
+      "score": 89,
+      "factors": {
+        "momentum": 0.886,
+        "value": 0.5,
+        "quality": 0.749,
+        "supply": 0.5,
+        "tech": 0.96
+      },
+      "prob_up": {
+        "d5": 0.515,
+        "d20": 0.531,
+        "d60": 0.554
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 269120,
+        "high": 284928
+      },
+      "targets": {
+        "bear": 259239,
+        "base": 328402,
+        "bull": 377804
+      },
+      "stop": 239479,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "031980",
+      "name": "피에스케이홀딩스",
+      "market": "KR",
+      "sector": "",
+      "score": 89,
+      "factors": {
+        "momentum": 0.894,
+        "value": 0.5,
+        "quality": 0.951,
+        "supply": 0.5,
+        "tech": 0.426
+      },
+      "prob_up": {
+        "d5": 0.515,
+        "d20": 0.531,
+        "d60": 0.554
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 117729,
+        "high": 129203
+      },
+      "targets": {
+        "bear": 110557,
+        "base": 160757,
+        "bull": 196614
+      },
+      "stop": 96214,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "161890",
+      "name": "한국콜마",
+      "market": "KR",
+      "sector": "",
+      "score": 89,
+      "factors": {
+        "momentum": 0.889,
+        "value": 0.5,
+        "quality": 0.618,
+        "supply": 0.5,
+        "tech": 0.96
+      },
+      "prob_up": {
+        "d5": 0.515,
+        "d20": 0.531,
+        "d60": 0.554
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 133146,
+        "high": 139952
+      },
+      "targets": {
+        "bear": 128893,
+        "base": 158668,
+        "bull": 179936
+      },
+      "stop": 120386,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "032500",
+      "name": "케이엠더블유",
+      "market": "KR",
+      "sector": "",
+      "score": 88,
+      "factors": {
+        "momentum": 0.876,
+        "value": 0.5,
+        "quality": 0.173,
+        "supply": 0.5,
+        "tech": 0.798
+      },
+      "prob_up": {
+        "d5": 0.515,
+        "d20": 0.531,
+        "d60": 0.554
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 22103,
+        "high": 24018
+      },
+      "targets": {
+        "bear": 20906,
+        "base": 29284,
+        "bull": 35268
+      },
+      "stop": 18513,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "008930",
+      "name": "한미사이언스",
+      "market": "KR",
+      "sector": "",
+      "score": 88,
+      "factors": {
+        "momentum": 0.881,
+        "value": 0.5,
+        "quality": 0.817,
+        "supply": 0.5,
+        "tech": 0.96
+      },
+      "prob_up": {
+        "d5": 0.515,
+        "d20": 0.531,
+        "d60": 0.554
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 55491,
+        "high": 58545
+      },
+      "targets": {
+        "bear": 53582,
+        "base": 66945,
+        "bull": 76489
+      },
+      "stop": 49764,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "085620",
+      "name": "미래에셋생명",
+      "market": "KR",
+      "sector": "",
+      "score": 87,
+      "factors": {
+        "momentum": 0.871,
+        "value": 0.5,
+        "quality": 0.036,
+        "supply": 0.5,
+        "tech": 0.96
+      },
+      "prob_up": {
+        "d5": 0.515,
+        "d20": 0.531,
+        "d60": 0.554
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 20696,
+        "high": 22462
+      },
+      "targets": {
+        "bear": 19592,
+        "base": 27320,
+        "bull": 32839
+      },
+      "stop": 17384,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "457190",
+      "name": "이수스페셜티케미컬",
+      "market": "KR",
+      "sector": "",
+      "score": 87,
+      "factors": {
+        "momentum": 0.866,
+        "value": 0.5,
+        "quality": 0.287,
+        "supply": 0.5,
+        "tech": 0.798
+      },
+      "prob_up": {
+        "d5": 0.515,
+        "d20": 0.531,
+        "d60": 0.554
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 82643,
+        "high": 88974
+      },
+      "targets": {
+        "bear": 78686,
+        "base": 106386,
+        "bull": 126171
+      },
+      "stop": 70771,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "126340",
+      "name": "비나텍",
+      "market": "KR",
+      "sector": "",
+      "score": 87,
+      "factors": {
+        "momentum": 0.868,
+        "value": 0.5,
+        "quality": 0.204,
+        "supply": 0.5,
+        "tech": 0.798
+      },
+      "prob_up": {
+        "d5": 0.515,
+        "d20": 0.531,
+        "d60": 0.554
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 97500,
+        "high": 106780
+      },
+      "targets": {
+        "bear": 91700,
+        "base": 132300,
+        "bull": 161300
+      },
+      "stop": 80100,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "034730",
+      "name": "SK",
+      "market": "KR",
+      "sector": "",
+      "score": 86,
+      "factors": {
+        "momentum": 0.86,
+        "value": 0.5,
+        "quality": 0.367,
+        "supply": 0.5,
+        "tech": 0.798
+      },
+      "prob_up": {
+        "d5": 0.515,
+        "d20": 0.531,
+        "d60": 0.554
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 562911,
+        "high": 595054
+      },
+      "targets": {
+        "bear": 542821,
+        "base": 683446,
+        "bull": 783893
+      },
+      "stop": 502643,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "033780",
+      "name": "KT&G",
+      "market": "KR",
+      "sector": "",
+      "score": 85,
+      "factors": {
+        "momentum": 0.85,
+        "value": 0.5,
+        "quality": 0.842,
+        "supply": 0.5,
+        "tech": 0.426
+      },
+      "prob_up": {
+        "d5": 0.515,
+        "d20": 0.531,
+        "d60": 0.554
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 164768,
+        "high": 168339
+      },
+      "targets": {
+        "bear": 162536,
+        "base": 178161,
+        "bull": 189321
+      },
+      "stop": 158071,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "009420",
+      "name": "한올바이오파마",
+      "market": "KR",
+      "sector": "",
+      "score": 85,
+      "factors": {
+        "momentum": 0.853,
+        "value": 0.5,
+        "quality": 0.437,
+        "supply": 0.5,
+        "tech": 0.798
+      },
+      "prob_up": {
+        "d5": 0.515,
+        "d20": 0.531,
+        "d60": 0.554
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 58514,
+        "high": 61531
+      },
+      "targets": {
+        "bear": 56629,
+        "base": 69829,
+        "bull": 79257
+      },
+      "stop": 52857,
+      "verified": false,
+      "note": "모멘텀 강세 · 20일 상승확률 53% — 관망"
     },
     {
       "ticker": "BIIB",
@@ -220,30 +1404,30 @@
       "sector": "Health Care",
       "score": 100,
       "factors": {
-        "momentum": 0.992,
+        "momentum": 0.997,
         "value": 0.5,
         "quality": 0.5,
         "supply": 0.5,
-        "tech": 0.878
+        "tech": 0.945
       },
       "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
       },
       "signal": "watch",
       "entry": {
-        "low": 289.01,
-        "high": 298.58
+        "low": 295.51,
+        "high": 305.64
       },
       "targets": {
-        "bear": 283.04,
-        "base": 324.87,
-        "bull": 354.75
+        "bear": 289.18,
+        "base": 333.48,
+        "bull": 365.13
       },
-      "stop": 271.08,
+      "stop": 276.52,
       "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
     },
     {
       "ticker": "MRNA",
@@ -256,26 +1440,90 @@
         "value": 0.5,
         "quality": 0.5,
         "supply": 0.5,
-        "tech": 0.878
+        "tech": 0.945
       },
       "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
       },
       "signal": "watch",
       "entry": {
-        "low": 249.99,
-        "high": 263.43
+        "low": 226.65,
+        "high": 240.19
       },
       "targets": {
-        "bear": 241.58,
-        "base": 300.42,
-        "bull": 342.44
+        "bear": 218.18,
+        "base": 277.42,
+        "bull": 319.74
       },
-      "stop": 224.77,
+      "stop": 201.26,
       "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "AMGN",
+      "name": "Amgen",
+      "market": "US",
+      "sector": "Health Care",
+      "score": 99,
+      "factors": {
+        "momentum": 0.985,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.945
+      },
+      "prob_up": {
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 466.04,
+        "high": 476.09
+      },
+      "targets": {
+        "bear": 459.77,
+        "base": 503.7,
+        "bull": 535.08
+      },
+      "stop": 447.22,
+      "verified": false,
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "REGN",
+      "name": "Regeneron Pharmaceuticals",
+      "market": "US",
+      "sector": "Health Care",
+      "score": 99,
+      "factors": {
+        "momentum": 0.987,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.945
+      },
+      "prob_up": {
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 1027.53,
+        "high": 1049.24
+      },
+      "targets": {
+        "bear": 1013.95,
+        "base": 1108.96,
+        "bull": 1176.83
+      },
+      "stop": 986.81,
+      "verified": false,
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
     },
     {
       "ticker": "CBOE",
@@ -284,158 +1532,62 @@
       "sector": "Financials",
       "score": 99,
       "factors": {
-        "momentum": 0.987,
+        "momentum": 0.99,
         "value": 0.5,
         "quality": 0.5,
         "supply": 0.5,
-        "tech": 0.878
+        "tech": 0.945
       },
       "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
       },
       "signal": "watch",
       "entry": {
-        "low": 378.01,
-        "high": 386.83
+        "low": 368.96,
+        "high": 377.77
       },
       "targets": {
-        "bear": 372.5,
-        "base": 411.07,
-        "bull": 438.62
+        "bear": 363.46,
+        "base": 402.01,
+        "bull": 429.54
       },
-      "stop": 361.48,
+      "stop": 352.44,
       "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
     },
     {
-      "ticker": "LLY",
-      "name": "Lilly (Eli)",
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
       "market": "US",
-      "sector": "Health Care",
-      "score": 99,
-      "factors": {
-        "momentum": 0.98,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 1409.09,
-        "high": 1440.21
-      },
-      "targets": {
-        "bear": 1389.65,
-        "base": 1525.77,
-        "bull": 1623.0
-      },
-      "stop": 1350.76,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "MAR",
-      "name": "Marriott International",
-      "market": "US",
-      "sector": "Consumer Discretionary",
-      "score": 99,
-      "factors": {
-        "momentum": 0.985,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 421.88,
-        "high": 428.18
-      },
-      "targets": {
-        "bear": 417.95,
-        "base": 445.5,
-        "bull": 465.18
-      },
-      "stop": 410.08,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "BDX",
-      "name": "Becton Dickinson",
-      "market": "US",
-      "sector": "Health Care",
+      "sector": "Information Technology",
       "score": 98,
       "factors": {
-        "momentum": 0.977,
+        "momentum": 0.975,
         "value": 0.5,
         "quality": 0.5,
         "supply": 0.5,
-        "tech": 0.878
+        "tech": 0.945
       },
       "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
       },
       "signal": "watch",
       "entry": {
-        "low": 217.65,
-        "high": 221.26
+        "low": 425.95,
+        "high": 448.14
       },
       "targets": {
-        "bear": 215.4,
-        "base": 231.19,
-        "bull": 242.46
+        "bear": 412.08,
+        "base": 509.17,
+        "bull": 578.53
       },
-      "stop": 210.89,
+      "stop": 384.34,
       "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "AMGN",
-      "name": "Amgen",
-      "market": "US",
-      "sector": "Health Care",
-      "score": 98,
-      "factors": {
-        "momentum": 0.965,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 474.64,
-        "high": 485.23
-      },
-      "targets": {
-        "bear": 468.03,
-        "base": 514.34,
-        "bull": 547.42
-      },
-      "stop": 454.8,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
     },
     {
       "ticker": "IDXX",
@@ -444,62 +1596,94 @@
       "sector": "Health Care",
       "score": 98,
       "factors": {
-        "momentum": 0.967,
+        "momentum": 0.98,
         "value": 0.5,
         "quality": 0.5,
         "supply": 0.5,
-        "tech": 0.878
+        "tech": 0.945
       },
       "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
       },
       "signal": "watch",
       "entry": {
-        "low": 708.89,
-        "high": 724.07
+        "low": 701.93,
+        "high": 715.77
       },
       "targets": {
-        "bear": 699.41,
-        "base": 765.81,
-        "bull": 813.23
+        "bear": 693.28,
+        "base": 753.82,
+        "bull": 797.07
       },
-      "stop": 680.44,
+      "stop": 675.98,
       "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
     },
     {
-      "ticker": "REGN",
-      "name": "Regeneron Pharmaceuticals",
+      "ticker": "RCL",
+      "name": "Royal Caribbean Group",
       "market": "US",
-      "sector": "Health Care",
+      "sector": "Consumer Discretionary",
       "score": 98,
       "factors": {
-        "momentum": 0.975,
+        "momentum": 0.982,
         "value": 0.5,
         "quality": 0.5,
         "supply": 0.5,
-        "tech": 0.878
+        "tech": 0.945
       },
       "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
       },
       "signal": "watch",
       "entry": {
-        "low": 1021.72,
-        "high": 1043.34
+        "low": 325.32,
+        "high": 334.31
       },
       "targets": {
-        "bear": 1008.21,
-        "base": 1102.79,
-        "bull": 1170.34
+        "bear": 319.7,
+        "base": 359.04,
+        "bull": 387.14
       },
-      "stop": 981.18,
+      "stop": 308.46,
       "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "EW",
+      "name": "Edwards Lifesciences",
+      "market": "US",
+      "sector": "Health Care",
+      "score": 97,
+      "factors": {
+        "momentum": 0.962,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.945
+      },
+      "prob_up": {
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 104.68,
+        "high": 106.52
+      },
+      "targets": {
+        "bear": 103.53,
+        "base": 111.59,
+        "bull": 117.35
+      },
+      "stop": 101.22,
+      "verified": false,
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
     },
     {
       "ticker": "MSI",
@@ -508,446 +1692,446 @@
       "sector": "Information Technology",
       "score": 97,
       "factors": {
-        "momentum": 0.952,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 548.86,
-        "high": 558.25
-      },
-      "targets": {
-        "bear": 543.0,
-        "base": 584.06,
-        "bull": 613.39
-      },
-      "stop": 531.27,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "A",
-      "name": "Agilent Technologies",
-      "market": "US",
-      "sector": "Health Care",
-      "score": 97,
-      "factors": {
         "momentum": 0.957,
         "value": 0.5,
         "quality": 0.5,
         "supply": 0.5,
-        "tech": 0.878
+        "tech": 0.945
       },
       "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
       },
       "signal": "watch",
       "entry": {
-        "low": 182.29,
-        "high": 186.55
+        "low": 543.24,
+        "high": 552.49
       },
       "targets": {
-        "bear": 179.63,
-        "base": 198.25,
-        "bull": 211.54
+        "bear": 537.47,
+        "base": 577.91,
+        "bull": 606.79
       },
-      "stop": 174.31,
+      "stop": 525.91,
       "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "EW",
-      "name": "Edwards Lifesciences",
-      "market": "US",
-      "sector": "Health Care",
-      "score": 96,
-      "factors": {
-        "momentum": 0.945,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 106.55,
-        "high": 108.68
-      },
-      "targets": {
-        "bear": 105.23,
-        "base": 114.51,
-        "bull": 121.14
-      },
-      "stop": 102.58,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "MO",
-      "name": "Altria",
-      "market": "US",
-      "sector": "Consumer Staples",
-      "score": 96,
-      "factors": {
-        "momentum": 0.942,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 78.35,
-        "high": 79.74
-      },
-      "targets": {
-        "bear": 77.48,
-        "base": 83.57,
-        "bull": 87.91
-      },
-      "stop": 75.74,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "HLT",
-      "name": "Hilton Worldwide",
-      "market": "US",
-      "sector": "Consumer Discretionary",
-      "score": 95,
-      "factors": {
-        "momentum": 0.94,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 366.48,
-        "high": 372.32
-      },
-      "targets": {
-        "bear": 362.83,
-        "base": 388.38,
-        "bull": 406.64
-      },
-      "stop": 355.53,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "GILD",
-      "name": "Gilead Sciences",
-      "market": "US",
-      "sector": "Health Care",
-      "score": 95,
-      "factors": {
-        "momentum": 0.935,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 171.23,
-        "high": 174.62
-      },
-      "targets": {
-        "bear": 169.11,
-        "base": 183.96,
-        "bull": 194.56
-      },
-      "stop": 164.86,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "PG",
-      "name": "Procter & Gamble",
-      "market": "US",
-      "sector": "Consumer Staples",
-      "score": 94,
-      "factors": {
-        "momentum": 0.925,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 175.49,
-        "high": 177.54
-      },
-      "targets": {
-        "bear": 174.22,
-        "base": 183.15,
-        "bull": 189.54
-      },
-      "stop": 171.66,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "RCL",
-      "name": "Royal Caribbean Group",
-      "market": "US",
-      "sector": "Consumer Discretionary",
-      "score": 94,
-      "factors": {
-        "momentum": 0.92,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 318.65,
-        "high": 328.43
-      },
-      "targets": {
-        "bear": 312.54,
-        "base": 355.3,
-        "bull": 385.85
-      },
-      "stop": 300.33,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "MCK",
-      "name": "McKesson",
-      "market": "US",
-      "sector": "Health Care",
-      "score": 94,
-      "factors": {
-        "momentum": 0.93,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 1068.42,
-        "high": 1087.11
-      },
-      "targets": {
-        "bear": 1056.74,
-        "base": 1138.49,
-        "bull": 1196.89
-      },
-      "stop": 1033.38,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "ADP",
-      "name": "Automatic Data Processing",
-      "market": "US",
-      "sector": "Industrials",
-      "score": 93,
-      "factors": {
-        "momentum": 0.915,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 317.4,
-        "high": 322.45
-      },
-      "targets": {
-        "bear": 314.25,
-        "base": 336.34,
-        "bull": 352.12
-      },
-      "stop": 307.93,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "ROP",
-      "name": "Roper Technologies",
-      "market": "US",
-      "sector": "Information Technology",
-      "score": 93,
-      "factors": {
-        "momentum": 0.917,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 483.39,
-        "high": 493.42
-      },
-      "targets": {
-        "bear": 477.12,
-        "base": 521.01,
-        "bull": 552.37
-      },
-      "stop": 464.58,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
     },
     {
       "ticker": "DLTR",
       "name": "Dollar Tree",
       "market": "US",
       "sector": "Consumer Staples",
-      "score": 93,
+      "score": 97,
       "factors": {
-        "momentum": 0.91,
+        "momentum": 0.942,
         "value": 0.5,
         "quality": 0.5,
         "supply": 0.5,
-        "tech": 0.878
+        "tech": 0.945
       },
       "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
       },
       "signal": "watch",
       "entry": {
-        "low": 147.21,
-        "high": 151.95
+        "low": 144.89,
+        "high": 149.67
       },
       "targets": {
-        "bear": 144.24,
-        "base": 164.99,
-        "bull": 179.82
+        "bear": 141.9,
+        "base": 162.83,
+        "bull": 177.78
       },
-      "stop": 138.31,
+      "stop": 135.92,
       "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
     },
     {
-      "ticker": "COST",
-      "name": "Costco",
+      "ticker": "LYV",
+      "name": "Live Nation Entertainment",
       "market": "US",
-      "sector": "Consumer Staples",
-      "score": 92,
+      "sector": "Communication Services",
+      "score": 96,
       "factors": {
-        "momentum": 0.905,
+        "momentum": 0.932,
         "value": 0.5,
         "quality": 0.5,
         "supply": 0.5,
-        "tech": 0.878
+        "tech": 0.945
       },
       "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
       },
       "signal": "watch",
       "entry": {
-        "low": 1087.37,
-        "high": 1102.35
+        "low": 193.81,
+        "high": 197.2
       },
       "targets": {
-        "bear": 1078.01,
-        "base": 1143.54,
-        "bull": 1190.35
+        "bear": 191.68,
+        "base": 206.54,
+        "bull": 217.15
       },
-      "stop": 1059.28,
+      "stop": 187.44,
       "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "market": "US",
+      "sector": "Financials",
+      "score": 96,
+      "factors": {
+        "momentum": 0.94,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.945
+      },
+      "prob_up": {
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 109.95,
+        "high": 112.16
+      },
+      "targets": {
+        "bear": 108.56,
+        "base": 118.25,
+        "bull": 125.18
+      },
+      "stop": 105.79,
+      "verified": false,
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "CCL",
+      "name": "Carnival Corporation",
+      "market": "US",
+      "sector": "Consumer Discretionary",
+      "score": 96,
+      "factors": {
+        "momentum": 0.937,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.945
+      },
+      "prob_up": {
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 28.96,
+        "high": 29.76
+      },
+      "targets": {
+        "bear": 28.46,
+        "base": 31.96,
+        "bull": 34.47
+      },
+      "stop": 27.46,
+      "verified": false,
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "ABNB",
+      "name": "Airbnb",
+      "market": "US",
+      "sector": "Consumer Discretionary",
+      "score": 96,
+      "factors": {
+        "momentum": 0.935,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.945
+      },
+      "prob_up": {
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 186.84,
+        "high": 191.27
+      },
+      "targets": {
+        "bear": 184.07,
+        "base": 203.47,
+        "bull": 217.32
+      },
+      "stop": 178.52,
+      "verified": false,
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "PG",
+      "name": "Procter & Gamble",
+      "market": "US",
+      "sector": "Consumer Staples",
+      "score": 95,
+      "factors": {
+        "momentum": 0.93,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.945
+      },
+      "prob_up": {
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 171.86,
+        "high": 173.78
+      },
+      "targets": {
+        "bear": 170.66,
+        "base": 179.05,
+        "bull": 185.03
+      },
+      "stop": 168.27,
+      "verified": false,
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
     },
     {
       "ticker": "MA",
       "name": "Mastercard",
       "market": "US",
       "sector": "Financials",
-      "score": 92,
+      "score": 95,
+      "factors": {
+        "momentum": 0.905,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.945
+      },
+      "prob_up": {
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 654.93,
+        "high": 665.17
+      },
+      "targets": {
+        "bear": 648.54,
+        "base": 693.32,
+        "bull": 725.3
+      },
+      "stop": 635.74,
+      "verified": false,
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "ABBV",
+      "name": "AbbVie",
+      "market": "US",
+      "sector": "Health Care",
+      "score": 94,
       "factors": {
         "momentum": 0.899,
         "value": 0.5,
         "quality": 0.5,
         "supply": 0.5,
-        "tech": 0.878
+        "tech": 0.945
       },
       "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
       },
       "signal": "watch",
       "entry": {
-        "low": 667.56,
-        "high": 678.74
+        "low": 287.67,
+        "high": 292.65
       },
       "targets": {
-        "bear": 660.58,
-        "base": 709.48,
-        "bull": 744.41
+        "bear": 284.56,
+        "base": 306.34,
+        "bull": 321.9
       },
-      "stop": 646.61,
+      "stop": 278.33,
       "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "ICE",
+      "name": "Intercontinental Exchange",
+      "market": "US",
+      "sector": "Financials",
+      "score": 94,
+      "factors": {
+        "momentum": 0.877,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.945
+      },
+      "prob_up": {
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 178.44,
+        "high": 181.0
+      },
+      "targets": {
+        "bear": 176.84,
+        "base": 188.04,
+        "bull": 196.04
+      },
+      "stop": 173.64,
+      "verified": false,
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "LMT",
+      "name": "Lockheed Martin",
+      "market": "US",
+      "sector": "Industrials",
+      "score": 94,
+      "factors": {
+        "momentum": 0.869,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.945
+      },
+      "prob_up": {
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 603.73,
+        "high": 614.31
+      },
+      "targets": {
+        "bear": 597.12,
+        "base": 643.4,
+        "bull": 676.46
+      },
+      "stop": 583.89,
+      "verified": false,
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "CMG",
+      "name": "Chipotle Mexican Grill",
+      "market": "US",
+      "sector": "Consumer Discretionary",
+      "score": 93,
+      "factors": {
+        "momentum": 0.789,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.945
+      },
+      "prob_up": {
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 39.41,
+        "high": 40.37
+      },
+      "targets": {
+        "bear": 38.8,
+        "base": 43.03,
+        "bull": 46.06
+      },
+      "stop": 37.59,
+      "verified": false,
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "DAL",
+      "name": "Delta Air Lines",
+      "market": "US",
+      "sector": "Industrials",
+      "score": 93,
+      "factors": {
+        "momentum": 0.794,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.945
+      },
+      "prob_up": {
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 84.05,
+        "high": 86.5
+      },
+      "targets": {
+        "bear": 82.51,
+        "base": 93.25,
+        "bull": 100.91
+      },
+      "stop": 79.45,
+      "verified": false,
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "COR",
+      "name": "Cencora",
+      "market": "US",
+      "sector": "Health Care",
+      "score": 93,
+      "factors": {
+        "momentum": 0.799,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.945
+      },
+      "prob_up": {
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 357.63,
+        "high": 364.17
+      },
+      "targets": {
+        "bear": 353.54,
+        "base": 382.17,
+        "bull": 402.62
+      },
+      "stop": 345.36,
+      "verified": false,
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
     },
     {
       "ticker": "ACN",
@@ -956,542 +2140,542 @@
       "sector": "Information Technology",
       "score": 92,
       "factors": {
-        "momentum": 0.907,
+        "momentum": 0.744,
         "value": 0.5,
         "quality": 0.5,
         "supply": 0.5,
-        "tech": 0.878
+        "tech": 0.945
       },
       "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
       },
       "signal": "watch",
       "entry": {
-        "low": 242.32,
-        "high": 251.33
+        "low": 233.54,
+        "high": 242.16
       },
       "targets": {
-        "bear": 236.68,
-        "base": 276.12,
-        "bull": 304.29
+        "bear": 228.16,
+        "base": 265.86,
+        "bull": 292.78
       },
-      "stop": 225.42,
+      "stop": 217.39,
       "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
     },
     {
-      "ticker": "LYV",
-      "name": "Live Nation Entertainment",
+      "ticker": "AMT",
+      "name": "American Tower",
+      "market": "US",
+      "sector": "Real Estate",
+      "score": 92,
+      "factors": {
+        "momentum": 0.769,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.945
+      },
+      "prob_up": {
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 187.14,
+        "high": 190.44
+      },
+      "targets": {
+        "bear": 185.08,
+        "base": 199.51,
+        "bull": 209.81
+      },
+      "stop": 180.95,
+      "verified": false,
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "GD",
+      "name": "General Dynamics",
+      "market": "US",
+      "sector": "Industrials",
+      "score": 91,
+      "factors": {
+        "momentum": 0.701,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.945
+      },
+      "prob_up": {
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 368.99,
+        "high": 374.19
+      },
+      "targets": {
+        "bear": 365.73,
+        "base": 388.51,
+        "bull": 404.78
+      },
+      "stop": 359.22,
+      "verified": false,
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "HCA",
+      "name": "HCA Healthcare",
+      "market": "US",
+      "sector": "Health Care",
+      "score": 91,
+      "factors": {
+        "momentum": 0.724,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.945
+      },
+      "prob_up": {
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 474.39,
+        "high": 485.44
+      },
+      "targets": {
+        "bear": 467.48,
+        "base": 515.84,
+        "bull": 550.38
+      },
+      "stop": 453.67,
+      "verified": false,
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "RTX",
+      "name": "RTX Corporation",
+      "market": "US",
+      "sector": "Industrials",
+      "score": 91,
+      "factors": {
+        "momentum": 0.706,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.945
+      },
+      "prob_up": {
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 204.23,
+        "high": 207.12
+      },
+      "targets": {
+        "bear": 202.43,
+        "base": 215.08,
+        "bull": 224.11
+      },
+      "stop": 198.81,
+      "verified": false,
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "FOXA",
+      "name": "Fox Corporation (Class A)",
       "market": "US",
       "sector": "Communication Services",
-      "score": 91,
-      "factors": {
-        "momentum": 0.892,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 189.05,
-        "high": 192.76
-      },
-      "targets": {
-        "bear": 186.74,
-        "base": 202.95,
-        "bull": 214.54
-      },
-      "stop": 182.1,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "market": "US",
-      "sector": "Financials",
-      "score": 91,
-      "factors": {
-        "momentum": 0.894,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 111.02,
-        "high": 113.17
-      },
-      "targets": {
-        "bear": 109.67,
-        "base": 119.08,
-        "bull": 125.8
-      },
-      "stop": 106.98,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "MRSH",
-      "name": "Marsh McLennan",
-      "market": "US",
-      "sector": "Financials",
       "score": 90,
       "factors": {
-        "momentum": 0.879,
+        "momentum": 0.616,
         "value": 0.5,
         "quality": 0.5,
         "supply": 0.5,
-        "tech": 0.878
+        "tech": 0.945
       },
       "prob_up": {
-        "d5": 0.521,
-        "d20": 0.538,
-        "d60": 0.546
+        "d5": 0.528,
+        "d20": 0.531,
+        "d60": 0.529
       },
       "signal": "watch",
       "entry": {
-        "low": 213.69,
-        "high": 217.37
+        "low": 69.42,
+        "high": 71.1
       },
       "targets": {
-        "bear": 211.4,
-        "base": 227.47,
-        "bull": 238.95
+        "bear": 68.38,
+        "base": 75.7,
+        "bull": 80.93
       },
-      "stop": 206.81,
+      "stop": 66.29,
       "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "DG",
+      "name": "Dollar General",
+      "market": "US",
+      "sector": "Consumer Staples",
+      "score": 90,
+      "factors": {
+        "momentum": 0.673,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.945
+      },
+      "prob_up": {
+        "d5": 0.526,
+        "d20": 0.534,
+        "d60": 0.532
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 135.94,
+        "high": 139.65
+      },
+      "targets": {
+        "bear": 133.61,
+        "base": 149.88,
+        "bull": 161.49
+      },
+      "stop": 128.97,
+      "verified": false,
+      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "IBM",
+      "name": "IBM",
+      "market": "US",
+      "sector": "Information Technology",
+      "score": 89,
+      "factors": {
+        "momentum": 0.487,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.945
+      },
+      "prob_up": {
+        "d5": 0.528,
+        "d20": 0.531,
+        "d60": 0.529
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 269.81,
+        "high": 278.59
+      },
+      "targets": {
+        "bear": 264.33,
+        "base": 302.73,
+        "bull": 330.16
+      },
+      "stop": 253.36,
+      "verified": false,
+      "note": "추세 정렬 양호 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "MAR",
+      "name": "Marriott International",
+      "market": "US",
+      "sector": "Consumer Discretionary",
+      "score": 88,
+      "factors": {
+        "momentum": 0.977,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.705
+      },
+      "prob_up": {
+        "d5": 0.528,
+        "d20": 0.531,
+        "d60": 0.529
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 413.87,
+        "high": 420.19
+      },
+      "targets": {
+        "bear": 409.92,
+        "base": 437.58,
+        "bull": 457.34
+      },
+      "stop": 402.01,
+      "verified": false,
+      "note": "모멘텀 강세·추세 정렬 양호 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "LLY",
+      "name": "Lilly (Eli)",
+      "market": "US",
+      "sector": "Health Care",
+      "score": 88,
+      "factors": {
+        "momentum": 0.965,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.705
+      },
+      "prob_up": {
+        "d5": 0.528,
+        "d20": 0.531,
+        "d60": 0.529
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 1355.92,
+        "high": 1386.22
+      },
+      "targets": {
+        "bear": 1336.98,
+        "base": 1469.56,
+        "bull": 1564.25
+      },
+      "stop": 1299.1,
+      "verified": false,
+      "note": "모멘텀 강세·추세 정렬 양호 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "HLT",
+      "name": "Hilton Worldwide",
+      "market": "US",
+      "sector": "Consumer Discretionary",
+      "score": 87,
+      "factors": {
+        "momentum": 0.952,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.705
+      },
+      "prob_up": {
+        "d5": 0.528,
+        "d20": 0.531,
+        "d60": 0.529
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 361.75,
+        "high": 367.24
+      },
+      "targets": {
+        "bear": 358.33,
+        "base": 382.31,
+        "bull": 399.44
+      },
+      "stop": 351.48,
+      "verified": false,
+      "note": "모멘텀 강세·추세 정렬 양호 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "MCK",
+      "name": "McKesson",
+      "market": "US",
+      "sector": "Health Care",
+      "score": 86,
+      "factors": {
+        "momentum": 0.945,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.705
+      },
+      "prob_up": {
+        "d5": 0.528,
+        "d20": 0.531,
+        "d60": 0.529
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 1060.76,
+        "high": 1077.14
+      },
+      "targets": {
+        "bear": 1050.52,
+        "base": 1122.2,
+        "bull": 1173.4
+      },
+      "stop": 1030.04,
+      "verified": false,
+      "note": "모멘텀 강세·추세 정렬 양호 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "BDX",
+      "name": "Becton Dickinson",
+      "market": "US",
+      "sector": "Health Care",
+      "score": 86,
+      "factors": {
+        "momentum": 0.917,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.705
+      },
+      "prob_up": {
+        "d5": 0.528,
+        "d20": 0.531,
+        "d60": 0.529
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 207.22,
+        "high": 211.24
+      },
+      "targets": {
+        "bear": 204.7,
+        "base": 222.3,
+        "bull": 234.88
+      },
+      "stop": 199.67,
+      "verified": false,
+      "note": "모멘텀 강세·추세 정렬 양호 · 20일 상승확률 53% — 관망"
+    },
+    {
+      "ticker": "A",
+      "name": "Agilent Technologies",
+      "market": "US",
+      "sector": "Health Care",
+      "score": 86,
+      "factors": {
+        "momentum": 0.925,
+        "value": 0.5,
+        "quality": 0.5,
+        "supply": 0.5,
+        "tech": 0.705
+      },
+      "prob_up": {
+        "d5": 0.528,
+        "d20": 0.531,
+        "d60": 0.529
+      },
+      "signal": "watch",
+      "entry": {
+        "low": 173.59,
+        "high": 177.65
+      },
+      "targets": {
+        "bear": 171.06,
+        "base": 188.81,
+        "bull": 201.49
+      },
+      "stop": 165.99,
+      "verified": false,
+      "note": "모멘텀 강세·추세 정렬 양호 · 20일 상승확률 53% — 관망"
     },
     {
       "ticker": "MSCI",
       "name": "MSCI",
       "market": "US",
       "sector": "Financials",
-      "score": 90,
+      "score": 85,
       "factors": {
-        "momentum": 0.884,
+        "momentum": 0.894,
         "value": 0.5,
         "quality": 0.5,
         "supply": 0.5,
-        "tech": 0.878
+        "tech": 0.705
       },
       "prob_up": {
-        "d5": 0.537,
-        "d20": 0.536,
-        "d60": 0.535
+        "d5": 0.528,
+        "d20": 0.531,
+        "d60": 0.529
       },
       "signal": "watch",
       "entry": {
-        "low": 651.25,
-        "high": 664.61
+        "low": 633.45,
+        "high": 644.67
       },
       "targets": {
-        "bear": 642.9,
-        "base": 701.34,
-        "bull": 743.08
+        "bear": 626.43,
+        "base": 675.53,
+        "bull": 710.61
       },
-      "stop": 626.21,
+      "stop": 612.4,
       "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
+      "note": "모멘텀 강세·추세 정렬 양호 · 20일 상승확률 53% — 관망"
     },
     {
-      "ticker": "AJG",
-      "name": "Arthur J. Gallagher & Co.",
-      "market": "US",
-      "sector": "Financials",
-      "score": 89,
-      "factors": {
-        "momentum": 0.869,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.521,
-        "d20": 0.538,
-        "d60": 0.546
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 287.57,
-        "high": 293.09
-      },
-      "targets": {
-        "bear": 284.12,
-        "base": 308.27,
-        "bull": 325.52
-      },
-      "stop": 277.22,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "HUM",
-      "name": "Humana",
+      "ticker": "CAH",
+      "name": "Cardinal Health",
       "market": "US",
       "sector": "Health Care",
-      "score": 89,
-      "factors": {
-        "momentum": 0.872,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.521,
-        "d20": 0.538,
-        "d60": 0.546
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 417.29,
-        "high": 433.72
-      },
-      "targets": {
-        "bear": 407.03,
-        "base": 478.89,
-        "bull": 530.22
-      },
-      "stop": 386.49,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "ED",
-      "name": "Consolidated Edison",
-      "market": "US",
-      "sector": "Utilities",
-      "score": 88,
-      "factors": {
-        "momentum": 0.864,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.521,
-        "d20": 0.538,
-        "d60": 0.546
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 120.02,
-        "high": 121.83
-      },
-      "targets": {
-        "bear": 118.89,
-        "base": 126.8,
-        "bull": 132.45
-      },
-      "stop": 116.63,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "CB",
-      "name": "Chubb Limited",
-      "market": "US",
-      "sector": "Financials",
-      "score": 88,
-      "factors": {
-        "momentum": 0.859,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.521,
-        "d20": 0.538,
-        "d60": 0.546
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 375.43,
-        "high": 380.28
-      },
-      "targets": {
-        "bear": 372.39,
-        "base": 393.62,
-        "bull": 408.79
-      },
-      "stop": 366.33,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "KR",
-      "name": "Kroger",
-      "market": "US",
-      "sector": "Consumer Staples",
-      "score": 87,
-      "factors": {
-        "momentum": 0.842,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.521,
-        "d20": 0.538,
-        "d60": 0.546
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 69.22,
-        "high": 70.98
-      },
-      "targets": {
-        "bear": 68.13,
-        "base": 75.8,
-        "bull": 81.28
-      },
-      "stop": 65.94,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "CME",
-      "name": "CME Group",
-      "market": "US",
-      "sector": "Financials",
-      "score": 87,
-      "factors": {
-        "momentum": 0.854,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.521,
-        "d20": 0.538,
-        "d60": 0.546
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 317.23,
-        "high": 322.01
-      },
-      "targets": {
-        "bear": 314.24,
-        "base": 335.17,
-        "bull": 350.12
-      },
-      "stop": 308.26,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "CL",
-      "name": "Colgate-Palmolive",
-      "market": "US",
-      "sector": "Consumer Staples",
-      "score": 86,
-      "factors": {
-        "momentum": 0.839,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.521,
-        "d20": 0.538,
-        "d60": 0.546
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 97.68,
-        "high": 99.3
-      },
-      "targets": {
-        "bear": 96.66,
-        "base": 103.76,
-        "bull": 108.83
-      },
-      "stop": 94.63,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "LMT",
-      "name": "Lockheed Martin",
-      "market": "US",
-      "sector": "Industrials",
-      "score": 86,
-      "factors": {
-        "momentum": 0.827,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.521,
-        "d20": 0.538,
-        "d60": 0.546
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 611.15,
-        "high": 622.49
-      },
-      "targets": {
-        "bear": 604.06,
-        "base": 653.69,
-        "bull": 689.14
-      },
-      "stop": 589.88,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "RSG",
-      "name": "Republic Services",
-      "market": "US",
-      "sector": "Industrials",
-      "score": 86,
-      "factors": {
-        "momentum": 0.832,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.521,
-        "d20": 0.538,
-        "d60": 0.546
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 248.56,
-        "high": 252.48
-      },
-      "targets": {
-        "bear": 246.11,
-        "base": 263.27,
-        "bull": 275.53
-      },
-      "stop": 241.2,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "CSX",
-      "name": "CSX Corporation",
-      "market": "US",
-      "sector": "Industrials",
       "score": 85,
       "factors": {
-        "momentum": 0.814,
+        "momentum": 0.91,
         "value": 0.5,
         "quality": 0.5,
         "supply": 0.5,
-        "tech": 0.878
+        "tech": 0.705
       },
       "prob_up": {
-        "d5": 0.521,
-        "d20": 0.538,
-        "d60": 0.546
+        "d5": 0.528,
+        "d20": 0.531,
+        "d60": 0.529
       },
       "signal": "watch",
       "entry": {
-        "low": 51.11,
-        "high": 52.02
+        "low": 264.32,
+        "high": 269.07
       },
       "targets": {
-        "bear": 50.55,
-        "base": 54.52,
-        "bull": 57.35
+        "bear": 261.36,
+        "base": 282.12,
+        "bull": 296.94
       },
-      "stop": 49.41,
+      "stop": 255.43,
       "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
+      "note": "모멘텀 강세·추세 정렬 양호 · 20일 상승확률 53% — 관망"
     },
     {
-      "ticker": "MMM",
-      "name": "3M",
+      "ticker": "GILD",
+      "name": "Gilead Sciences",
       "market": "US",
-      "sector": "Industrials",
+      "sector": "Health Care",
       "score": 85,
       "factors": {
-        "momentum": 0.824,
+        "momentum": 0.907,
         "value": 0.5,
         "quality": 0.5,
         "supply": 0.5,
-        "tech": 0.878
+        "tech": 0.705
       },
       "prob_up": {
-        "d5": 0.521,
-        "d20": 0.538,
-        "d60": 0.546
+        "d5": 0.528,
+        "d20": 0.531,
+        "d60": 0.529
       },
       "signal": "watch",
       "entry": {
-        "low": 189.04,
-        "high": 192.3
+        "low": 164.24,
+        "high": 167.43
       },
       "targets": {
-        "bear": 187.0,
-        "base": 201.28,
-        "bull": 211.48
+        "bear": 162.24,
+        "base": 176.19,
+        "bull": 186.16
       },
-      "stop": 182.92,
+      "stop": 158.26,
       "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
-    },
-    {
-      "ticker": "LIN",
-      "name": "Linde plc",
-      "market": "US",
-      "sector": "Materials",
-      "score": 85,
-      "factors": {
-        "momentum": 0.817,
-        "value": 0.5,
-        "quality": 0.5,
-        "supply": 0.5,
-        "tech": 0.878
-      },
-      "prob_up": {
-        "d5": 0.521,
-        "d20": 0.538,
-        "d60": 0.546
-      },
-      "signal": "watch",
-      "entry": {
-        "low": 517.22,
-        "high": 525.12
-      },
-      "targets": {
-        "bear": 512.28,
-        "base": 546.85,
-        "bull": 571.54
-      },
-      "stop": 502.41,
-      "verified": false,
-      "note": "추세 정렬 양호·모멘텀 강세 · 20일 상승확률 54% — 관망"
+      "note": "모멘텀 강세·추세 정렬 양호 · 20일 상승확률 53% — 관망"
     }
   ]
 }
